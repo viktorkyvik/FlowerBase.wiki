@@ -8,4 +8,8 @@ Hi! My name is Viktor, and I turned 18 earlier this year. As mentioned above, I 
 
 I see myself as a curious person who is always interested in learning new things. When I set a goal for myself, I am determined to see it through, regardless of the challenges along the way.
 
+Outside of school and my hobbies, I work as a football referee for children of various ages and as a private mathematics tutor. Both of these roles have given me valuable experience in communication, responsibility, and working with others.
+
 ## Sophia
+
+fill in yours
