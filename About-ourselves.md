@@ -1,5 +1,11 @@
 # Us
-We are two students at Elvebakken VGS in Oslo, Norway. We share an intrest in programming and electrical engineering and have high ambitions for future studies. This project is a way for both of us to gain knowledge and practical experience in our intrest, and strengthen future applications for universities and job opportunities.
+We are two students at Elvebakken VGS in Oslo, Norway, with a shared interest in programming and electrical engineering. We have ambitious goals for our future studies and careers, and this project gives us an opportunity to develop our knowledge and gain practical experience in both fields.
+
+Through this project, we aim to strengthen our technical skills, explore our interests in greater depth, and build experience that will support our future applications to universities and relevant job opportunities.
 
 ## Viktor
+Hi! My name is Viktor, and I turned 18 earlier this year. As mentioned above, I have a strong interest in programming and electrical engineering, but I also enjoy more casual hobbies such as gaming with freinds, working out, and cooking.
+
+I see myself as a curious person who is always interested in learning new things. When I set a goal for myself, I am determined to see it through, regardless of the challenges along the way.
+
 ## Sophia
