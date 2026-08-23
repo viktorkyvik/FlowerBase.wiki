@@ -1,2 +1,2 @@
 # Welcome to the FlowerBase wiki!
-In here you will find all useful information about us, and our project.
+Here, you will find all the useful information about us, our project, and the work we have done throughout its development.
