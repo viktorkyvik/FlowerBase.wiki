@@ -12,7 +12,7 @@ When the components finally arrived, we quickly discovered that we had forgotten
 
 ## First Hardware Tests
 
-We started by testing our components individually. After some initial troubleshooting, we successfully got an ESP32 programmed and communicating with our setup, as well as a working water pump. From there, we began experimenting with the MOSFET circuit. After a few hours of testing and tinkering, we finally achieved some significant progress.
+We started by testing our components individually. After some initial troubleshooting, we successfully got an ESP32 programmed and communicating with our setup, adjusted our stepdown LM2596S for 12V to 5V, as well as a working water pump. From there, we began experimenting with the MOSFET circuit. After a few hours of testing and tinkering, we finally achieved some significant progress.
 
 Our first successful circuit was a small breadboard setup in which the ESP32 controlled an LED by opening and closing the MOSFET's gate. While the LED could obviously have been powered directly from the ESP32 since it requires very little power, this setup allowed us to test the exact principle we would later use with the water pump as the load. The MOSFET would allow the ESP32 to control a separate, higher-power circuit without having to supply the pump's current itself.
 
