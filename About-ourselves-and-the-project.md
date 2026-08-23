@@ -28,4 +28,4 @@ https://drive.google.com/file/d/1ozN4UhjnBocOFv0UI0XhMWv5OfByC4O6/edit
 
 Around the same time, we finalized our circuit design using the digital circuit simulator **Cirkit Designer** rather than continuing to draw the circuit on paper. This gave us a clearer overview of the complete circuit and allowed us to verify how the different components would be connected before continuing with the physical build.
 
-<img width="3000" height="2859" alt="circuit_image" src="https://github.com/user-attachments/assets/f65492ec-89ca-4021-8a77-30355a12cad9" />
+https://app.cirkitdesigner.com/project/c923b2f2-73cb-4442-8baf-17d70bb1825f
