@@ -1,4 +1,3 @@
-# About ourselves
 We are two students from Elvebakken VGS in Oslo, Norway working collaboratively on this project. Our work spans a broad range of areas within electronics and technology, from front-end web development using HTML, JS, and CSS, to building a back-end database for connecting microcontrollers via HTTP and storing data, as well as electrical engineering involving circuit design and the integration of components.
 
 The goal of our project is to expand our knowledge and gain practical experience across these different fields. At the same time, we aim to develop a diverse, technical skillset that will strengthen our applications for future university studies and relevant employment opportunities.
