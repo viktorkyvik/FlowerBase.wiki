@@ -1,4 +1,4 @@
-# Us
+## Us
 We are two students at Elvebakken VGS in Oslo, Norway, with a shared interest in programming and electrical engineering. We have ambitious goals for our future studies and careers, and this project gives us an opportunity to develop our knowledge and gain practical experience in both fields.
 
 Through this project, we aim to strengthen our technical skills, explore our interests in greater depth, and build experience that will support our future applications to universities and relevant job opportunities.
