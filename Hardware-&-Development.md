@@ -1,6 +1,7 @@
 # Initial Development
 
 Planning which components we needed to create an automatic watering system was the first step of the project. We decided on a system that would use a water pump to push water through a silicone tube and deliver water directly to the plant. Since our ESP32 microcontroller could only supply a maximum of 5V and limited current to the pump, we needed a separate power supply for the pump. This power supply also needed to be switched on and off by a 5V control signal from the ESP32. To achieve this, we planned to use an N-channel MOSFET as an electronic switch, allowing the ESP32 to control the pump without powering it directly.
+
 Some crucial data we needed to sustain the automatic watering system is soil misture and weight. To effectively manage the soil moisture data, we planned to use four capcitive moisture sensor. We also planned to build our own weighing scale by connecting four single point full bridge load cells (for stability) to a HX711, which can convert analog data from the load cells to digital data, which the ESP32 is able to read. 
 
 ## List of components used
